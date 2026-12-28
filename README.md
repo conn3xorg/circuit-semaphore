@@ -169,7 +169,7 @@ Change `semaphore_version` and `image_digest` together. `conn3x plan` shows the 
 
 ## Requirements
 
-Requires Conn3x v0.7.0 or later and systemd on each host. The image is built for amd64 and arm64. Each host needs to reach its package mirror and Docker Hub. `conn3x init` fetches circuit-podman from GitHub.
+Requires Conn3x v0.29.0 or later and systemd on each host. The image is built for amd64 and arm64. Each host needs to reach its package mirror and Docker Hub. `conn3x init` fetches circuit-podman from GitHub.
 
 ## Tested on
 
